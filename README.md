@@ -35,20 +35,6 @@ I'm pursuing a Master of Computer Applications at MIT Manipal. I build web appli
 | **Databases & data** | `SQL` `MongoDB` `NumPy` `pandas` |
 | **Tools & deployment** | `Git` `GitHub` `Postman` `Figma` `Vercel` `Render` |
 
-## GitHub activity
-
-<p align="center">
-  <a href="https://github.com/sanjayzorojuro#contribution-activity">
-    <img src="https://streak-stats.demolab.com/?user=sanjayzorojuro&amp;theme=github-dark-blue&amp;hide_border=true" alt="Total GitHub contributions, current streak, and longest streak" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/sanjayzorojuro#contribution-activity">
-    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sanjayzorojuro&amp;theme=github-compact&amp;hide_border=true" alt="GitHub contribution activity over the last 31 days" />
-  </a>
-</p>
-
 
 ## GitHub activity
 
