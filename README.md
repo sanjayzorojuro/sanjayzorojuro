@@ -48,3 +48,29 @@ I'm pursuing a Master of Computer Applications at MIT Manipal. I build web appli
     <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sanjayzorojuro&amp;theme=github-compact&amp;hide_border=true" alt="GitHub contribution activity over the last 31 days" />
   </a>
 </p>
+
+
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/sanjayzorojuro?tab=followers">
+    <img src="https://img.shields.io/github/followers/sanjayzorojuro?style=flat-square&amp;logo=github&amp;label=Followers" alt="GitHub followers" />
+  </a>
+</p>
+
+<p align="center">
+  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sanjayzorojuro&amp;theme=github_dark" alt="GitHub stats for commits, pull requests, issues, stars, and repositories contributed to" />
+  <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sanjayzorojuro&amp;theme=github_dark&amp;utcOffset=5.5" alt="GitHub commits by hour of day in Indian Standard Time" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/sanjayzorojuro#contribution-activity">
+    <img src="https://streak-stats.demolab.com/?user=sanjayzorojuro&amp;theme=github-dark-blue&amp;hide_border=true" alt="Total GitHub contributions, current streak, and longest streak" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/sanjayzorojuro#contribution-activity">
+    <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sanjayzorojuro&amp;theme=github-compact&amp;hide_border=true" alt="GitHub contribution activity over the last 31 days" />
+  </a>
+</p>
