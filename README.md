@@ -30,7 +30,7 @@ I'm pursuing a Master of Computer Applications at MIT Manipal. I build web appli
 
 | Area | Technologies |
 | :--- | :--- |
-| **Languages** | `Java` `Python` `JavaScript` `PHP` |
+| **Languages** | `Java` `Python` `JavaScript` `PHP` `C++` |
 | **Web & backend** | `HTML` `CSS` `Node.js` `Express.js` |
 | **Databases & data** | `SQL` `MongoDB` `NumPy` `pandas` |
 | **Tools & deployment** | `Git` `GitHub` `Postman` `Figma` `Vercel` `Render` |
@@ -38,11 +38,6 @@ I'm pursuing a Master of Computer Applications at MIT Manipal. I build web appli
 
 ## GitHub activity
 
-<p align="center">
-  <a href="https://github.com/sanjayzorojuro?tab=followers">
-    <img src="https://img.shields.io/github/followers/sanjayzorojuro?style=flat-square&amp;logo=github&amp;label=Followers" alt="GitHub followers" />
-  </a>
-</p>
 
 <p align="center">
   <img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sanjayzorojuro&amp;theme=github_dark" alt="GitHub stats for commits, pull requests, issues, stars, and repositories contributed to" />
